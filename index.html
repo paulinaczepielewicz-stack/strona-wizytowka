@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paulina Czepielewicz · paulinye</title>
+<style>
+  :root {
+    --tlo: #f4efe8;
+    --karta: #fbf8f4;
+    --tekst: #3a2a21;
+    --akcent: #8a6a55;
+    --linia: #e3d8cc;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--tlo);
+    color: var(--tekst);
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+  }
+  .serif { font-family: Georgia, "Times New Roman", serif; font-style: italic; font-weight: 400; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px 64px; }
+
+  header.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+    align-items: center;
+  }
+  .hero img {
+    width: 100%;
+    display: block;
+    border-radius: 2px;
+  }
+  .maly {
+    font-size: 12px;
+    letter-spacing: .22em;
+    text-transform: uppercase;
+    color: var(--akcent);
+  }
+  h1 { font-size: clamp(40px, 6vw, 64px); line-height: 1.05; margin: 14px 0 20px; }
+  .kreska { width: 48px; height: 1px; background: var(--tekst); margin: 22px 0; }
+  .lead { font-size: 18px; max-width: 30em; }
+
+  .liczby {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid var(--linia);
+    border-bottom: 1px solid var(--linia);
+    margin: 72px 0;
+  }
+  .liczby div { padding: 28px 12px; text-align: center; }
+  .liczby div + div { border-left: 1px solid var(--linia); }
+  .liczby strong { display: block; font-size: 40px; line-height: 1.1; }
+
+  h2 { font-size: 36px; margin-bottom: 28px; }
+  .kafelki { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .kafelek { background: var(--karta); padding: 28px 26px; }
+  .kafelek h3 { font-size: 24px; margin-bottom: 8px; }
+
+  .kontakt { text-align: center; margin-top: 80px; }
+  .kontakt p { margin-bottom: 28px; }
+  .przyciski { display: flex; gap: 14px; justify-content: center; flex-wrap: wrap; }
+  .przyciski a {
+    color: var(--tekst);
+    text-decoration: none;
+    border: 1px solid var(--tekst);
+    padding: 12px 26px;
+    font-size: 14px;
+    letter-spacing: .08em;
+    transition: background .2s, color .2s;
+  }
+  .przyciski a:hover { background: var(--tekst); color: var(--tlo); }
+
+  footer { text-align: center; margin-top: 72px; font-size: 13px; color: var(--akcent); }
+
+  @media (max-width: 760px) {
+    header.hero { grid-template-columns: 1fr; gap: 32px; }
+    .kafelki { grid-template-columns: 1fr; }
+    .liczby strong { font-size: 30px; }
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+
+    <header class="hero">
+      <img src="foto.jpg" alt="Paulina Czepielewicz">
+      <div>
+        <span class="maly">paulinye</span>
+        <h1 class="serif">Paulina<br>Czepielewicz</h1>
+        <div class="kreska"></div>
+        <p class="lead">Podróżuję, uczę jogi i opowiadam o świecie – od piętnastu lat w sieci.
+          Lubię proste rzeczy, które dobrze się sprawdzają na co dzień: dobrą kawę,
+          poranną praktykę i plecak spakowany w kwadrans.</p>
+      </div>
+    </header>
+
+    <section class="liczby">
+      <div><strong class="serif">60</strong><span class="maly">krajów</span></div>
+      <div><strong class="serif">15</strong><span class="maly">lat w sieci</span></div>
+      <div><strong class="serif">#1</strong><span class="maly">travel influencer 2020/21</span></div>
+    </section>
+
+    <section>
+      <h2 class="serif">Co robię</h2>
+      <div class="kafelki">
+        <div class="kafelek">
+          <h3 class="serif">Podróże</h3>
+          <p>Kostaryka, Kenia, Seszele, Sardynia – pokazuję miejsca bez filtra i z praktycznymi wskazówkami.</p>
+        </div>
+        <div class="kafelek">
+          <h3 class="serif">Joga</h3>
+          <p>Jestem nauczycielką jogi i aerial jogi. Ruch to dla mnie sposób na spokój i dobry dzień.</p>
+        </div>
+        <div class="kafelek">
+          <h3 class="serif">Współprace</h3>
+          <p>Tworzę treści z markami, które pasują do mojego stylu życia – naturalnie i z historią.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="kontakt">
+      <h2 class="serif">Porozmawiajmy</h2>
+      <p>Masz pomysł na współpracę albo pytanie o podróże? Zajrzyj do mnie.</p>
+      <div class="przyciski">
+        <a href="https://www.instagram.com/paulinye" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.paulinye.com" target="_blank" rel="noopener">paulinye.com</a>
+      </div>
+    </section>
+
+    <footer>© 2026 Paulina Czepielewicz</footer>
+  </div>
+</body>
+</html>
